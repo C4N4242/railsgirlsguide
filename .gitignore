@@ -35,3 +35,6 @@
 /config/master.key
 
 dump.rdb
+
+# Uploaded files (CarrierWave)
+public/uploads/
